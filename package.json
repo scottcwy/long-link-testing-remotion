@@ -1,0 +1,15 @@
+{
+  "name": "long-link-testing-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx LongLinkTesting out/long-link-testing.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "remotion": "4.0.549",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  }
+}
